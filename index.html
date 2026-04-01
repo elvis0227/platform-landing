@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A sleek, futuristic landing page for your platform."
+    />
+    <meta name="theme-color" content="#0b1020" />
+    <title>Nova — Next‑gen Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <div class="bg">
+      <canvas class="bg__particles" id="particles" aria-hidden="true"></canvas>
+      <div class="bg__grid" aria-hidden="true"></div>
+      <div class="bg__aurora" aria-hidden="true"></div>
+      <div class="bg__vignette" aria-hidden="true"></div>
+    </div>
+
+    <header class="topbar" data-elevate>
+      <div class="container topbar__inner">
+        <div class="brand">
+          <span class="brand__mark" aria-hidden="true"></span>
+          <span class="brand__name">Nova</span>
+          <span class="brand__tag">Platform</span>
+        </div>
+
+        <nav class="nav" aria-label="Primary">
+          <a class="nav__link" href="#features">Features</a>
+          <a class="nav__link" href="#how">How it works</a>
+          <a class="nav__link" href="#security">Security</a>
+          <a class="nav__link" href="#pricing">Pricing</a>
+        </nav>
+
+        <div class="topbar__cta">
+          <button class="btn btn--ghost" type="button" data-open="demo">
+            Request demo
+          </button>
+          <a class="btn btn--primary" href="#pricing">Get started</a>
+        </div>
+
+        <button
+          class="iconbtn topbar__menu"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          data-menu
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <div class="mobile" data-mobile>
+        <div class="container mobile__inner">
+          <a class="mobile__link" href="#features">Features</a>
+          <a class="mobile__link" href="#how">How it works</a>
+          <a class="mobile__link" href="#security">Security</a>
+          <a class="mobile__link" href="#pricing">Pricing</a>
+          <div class="mobile__actions">
+            <button class="btn btn--ghost" type="button" data-open="demo">
+              Request demo
+            </button>
+            <a class="btn btn--primary" href="#pricing">Get started</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero__inner">
+          <div class="hero__content">
+            <div class="pill" data-reveal>
+              <span class="pill__dot" aria-hidden="true"></span>
+              <span>Immersive. Intelligent. Instant.</span>
+            </div>
+
+            <h1 class="hero__title" data-reveal>
+              The premium platform that feels
+              <span class="grad">next‑generation</span>.
+            </h1>
+
+            <p class="hero__sub" data-reveal>
+              Ship experiences your users can feel—fast workflows, real-time
+              insights, and an interface engineered for clarity.
+            </p>
+
+            <div class="hero__actions" data-reveal>
+              <a class="btn btn--primary btn--lg" href="#pricing">Start now</a>
+              <button class="btn btn--ghost btn--lg" type="button" data-open="demo">
+                Book a demo
+              </button>
+              <div class="meta">
+                <div class="meta__row">
+                  <span class="meta__spark" aria-hidden="true"></span>
+                  <span>Launch-ready in minutes</span>
+                </div>
+                <div class="meta__row">
+                  <span class="meta__spark" aria-hidden="true"></span>
+                  <span>Built for teams & enterprise</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="logos" aria-label="Trusted by">
+              <span class="logos__label">Trusted by teams who move fast</span>
+              <div class="logos__row" data-reveal>
+                <span class="logo">Apex</span>
+                <span class="logo">Pulse</span>
+                <span class="logo">Orbit</span>
+                <span class="logo">Helio</span>
+                <span class="logo">Vertex</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__visual" aria-hidden="true">
+            <div class="device" data-tilt>
+              <div class="device__glow"></div>
+              <div class="device__top">
+                <div class="device__dots">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="device__status">
+                  <span class="chip">LIVE</span>
+                  <span class="chip chip--muted">v3.1</span>
+                </div>
+              </div>
+              <div class="device__body">
+                <div class="kpis">
+                  <div class="kpi">
+                    <span class="kpi__label">Latency</span>
+                    <span class="kpi__value"
+                      ><span data-count="14">0</span> ms</span
+                    >
+                  </div>
+                  <div class="kpi">
+                    <span class="kpi__label">Uptime</span>
+                    <span class="kpi__value"
+                      ><span data-count="99.98">0</span>%</span
+                    >
+                  </div>
+                  <div class="kpi">
+                    <span class="kpi__label">Throughput</span>
+                    <span class="kpi__value"
+                      ><span data-count="240">0</span>/s</span
+                    >
+                  </div>
+                </div>
+
+                <div class="panel">
+                  <div class="panel__head">
+                    <span class="panel__title">Realtime Insights</span>
+                    <span class="panel__badge">Auto‑generated</span>
+                  </div>
+                  <div class="panel__chart">
+                    <span style="--h: 55%"></span>
+                    <span style="--h: 80%"></span>
+                    <span style="--h: 62%"></span>
+                    <span style="--h: 92%"></span>
+                    <span style="--h: 70%"></span>
+                    <span style="--h: 88%"></span>
+                    <span style="--h: 60%"></span>
+                  </div>
+                  <div class="panel__foot">
+                    <span class="hint">Forecast confidence</span>
+                    <span class="meter"
+                      ><i style="--p: 78%"></i><b>78%</b></span
+                    >
+                  </div>
+                </div>
+
+                <div class="cards">
+                  <div class="card">
+                    <span class="card__icon" aria-hidden="true">⟡</span>
+                    <div class="card__txt">
+                      <b>Adaptive UI</b>
+                      <span>Feels tailored to every workflow.</span>
+                    </div>
+                  </div>
+                  <div class="card">
+                    <span class="card__icon" aria-hidden="true">⌁</span>
+                    <div class="card__txt">
+                      <b>Secure by design</b>
+                      <span>Controls that scale with you.</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="orbs" data-parallax>
+              <span class="orb orb--a"></span>
+              <span class="orb orb--b"></span>
+              <span class="orb orb--c"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="h2" data-reveal>
+              A vibrant system for shipping faster.
+            </h2>
+            <p class="lead" data-reveal>
+              Designed for speed and precision: immersive visuals, smooth
+              interactions, and a premium interface that communicates trust.
+            </p>
+          </div>
+
+          <div class="grid" data-stagger>
+            <article class="feat" data-reveal>
+              <div class="feat__top">
+                <span class="feat__icon" aria-hidden="true">⬡</span>
+                <span class="feat__chip">Realtime</span>
+              </div>
+              <h3>Instant signals</h3>
+              <p>Streaming updates and crisp status indicators—always current.</p>
+            </article>
+
+            <article class="feat" data-reveal>
+              <div class="feat__top">
+                <span class="feat__icon" aria-hidden="true">◇</span>
+                <span class="feat__chip">Automation</span>
+              </div>
+              <h3>Smart workflows</h3>
+              <p>Automate repetitive steps with elegant, reliable controls.</p>
+            </article>
+
+            <article class="feat" data-reveal>
+              <div class="feat__top">
+                <span class="feat__icon" aria-hidden="true">◎</span>
+                <span class="feat__chip">Scale</span>
+              </div>
+              <h3>Built to grow</h3>
+              <p>Performance that stays silky—from first users to millions.</p>
+            </article>
+
+            <article class="feat" data-reveal>
+              <div class="feat__top">
+                <span class="feat__icon" aria-hidden="true">⟠</span>
+                <span class="feat__chip">Clarity</span>
+              </div>
+              <h3>Premium UX</h3>
+              <p>High-contrast, accessible UI with refined motion and depth.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="how">
+        <div class="container">
+          <div class="split">
+            <div class="split__copy">
+              <h2 class="h2" data-reveal>From setup to wow in one flow.</h2>
+              <p class="lead" data-reveal>
+                Connect your data, configure your spaces, and launch a premium
+                experience that feels effortlessly futuristic.
+              </p>
+
+              <ol class="steps">
+                <li class="step" data-reveal>
+                  <span class="step__num">01</span>
+                  <div class="step__body">
+                    <b>Connect</b>
+                    <span>Bring APIs, databases, or events—securely.</span>
+                  </div>
+                </li>
+                <li class="step" data-reveal>
+                  <span class="step__num">02</span>
+                  <div class="step__body">
+                    <b>Compose</b>
+                    <span>Build modules like cards—clean and modular.</span>
+                  </div>
+                </li>
+                <li class="step" data-reveal>
+                  <span class="step__num">03</span>
+                  <div class="step__body">
+                    <b>Launch</b>
+                    <span>Ship with monitoring, controls, and confidence.</span>
+                  </div>
+                </li>
+              </ol>
+            </div>
+
+            <div class="split__panel" data-reveal>
+              <div class="glass">
+                <div class="glass__head">
+                  <span class="glass__title">System health</span>
+                  <span class="glass__pill">Green</span>
+                </div>
+                <div class="glass__rows">
+                  <div class="row">
+                    <span>Edge delivery</span>
+                    <span class="ok">Stable</span>
+                  </div>
+                  <div class="row">
+                    <span>Compute</span>
+                    <span class="ok">Optimized</span>
+                  </div>
+                  <div class="row">
+                    <span>Security</span>
+                    <span class="ok">Hardened</span>
+                  </div>
+                </div>
+                <div class="glass__cta">
+                  <button class="btn btn--primary" type="button" data-open="demo">
+                    Generate report
+                  </button>
+                  <span class="tiny">Export as PDF, JSON, or dashboard view.</span>
+                </div>
+              </div>
+              <div class="flare" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="security">
+        <div class="container">
+          <div class="banner" data-reveal>
+            <div class="banner__copy">
+              <h2 class="h2">Security that feels invisible.</h2>
+              <p class="lead">
+                Granular roles, audit trails, and encrypted transport—delivered
+                with an interface that stays calm under pressure.
+              </p>
+              <div class="banner__badges" aria-label="Security highlights">
+                <span class="badge">Encryption</span>
+                <span class="badge">Audit logs</span>
+                <span class="badge">SSO-ready</span>
+                <span class="badge">Rate limiting</span>
+              </div>
+            </div>
+            <div class="banner__viz" aria-hidden="true">
+              <div class="ring ring--a"></div>
+              <div class="ring ring--b"></div>
+              <div class="ring ring--c"></div>
+              <div class="shield"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="pricing">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="h2" data-reveal>Pricing that scales with ambition.</h2>
+            <p class="lead" data-reveal>
+              Start sleek. Upgrade when you need more control, speed, and
+              governance.
+            </p>
+          </div>
+
+          <div class="pricing" data-stagger>
+            <article class="price" data-reveal>
+              <div class="price__head">
+                <h3>Starter</h3>
+                <p>For individual builders and pilots.</p>
+              </div>
+              <div class="price__money">
+                <span class="price__amount">$19</span>
+                <span class="price__term">/mo</span>
+              </div>
+              <ul class="list">
+                <li>Core modules</li>
+                <li>Realtime dashboard</li>
+                <li>Community support</li>
+              </ul>
+              <a class="btn btn--ghost" href="#" role="button">Choose Starter</a>
+            </article>
+
+            <article class="price price--pro" data-reveal>
+              <div class="price__tag">Most popular</div>
+              <div class="price__head">
+                <h3>Pro</h3>
+                <p>For teams shipping continuously.</p>
+              </div>
+              <div class="price__money">
+                <span class="price__amount">$59</span>
+                <span class="price__term">/mo</span>
+              </div>
+              <ul class="list">
+                <li>Everything in Starter</li>
+                <li>Automation + templates</li>
+                <li>Advanced permissions</li>
+              </ul>
+              <a class="btn btn--primary" href="#" role="button">Choose Pro</a>
+            </article>
+
+            <article class="price" data-reveal>
+              <div class="price__head">
+                <h3>Enterprise</h3>
+                <p>For mission-critical platforms.</p>
+              </div>
+              <div class="price__money">
+                <span class="price__amount">Custom</span>
+                <span class="price__term">/yr</span>
+              </div>
+              <ul class="list">
+                <li>SSO + SCIM</li>
+                <li>Dedicated support</li>
+                <li>Security reviews</li>
+              </ul>
+              <button class="btn btn--ghost" type="button" data-open="demo">
+                Talk to sales
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta">
+        <div class="container cta__inner" data-reveal>
+          <div class="cta__copy">
+            <h2 class="h2">Ready to make your product feel premium?</h2>
+            <p class="lead">
+              Replace “good enough” with “unmistakably next‑gen.”
+            </p>
+          </div>
+          <div class="cta__actions">
+            <a class="btn btn--primary btn--lg" href="#pricing">Start now</a>
+            <button class="btn btn--ghost btn--lg" type="button" data-open="demo">
+              Request a demo
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <span class="brand__mark" aria-hidden="true"></span>
+          <span>Nova</span>
+        </div>
+        <div class="footer__links">
+          <a href="#features">Features</a>
+          <a href="#security">Security</a>
+          <a href="#pricing">Pricing</a>
+        </div>
+        <div class="footer__meta">
+          <span>© <span id="year"></span> Nova Platform</span>
+        </div>
+      </div>
+    </footer>
+
+    <dialog class="modal" id="demo">
+      <form class="modal__card" method="dialog">
+        <div class="modal__head">
+          <div>
+            <b>Request a demo</b>
+            <p>We’ll reply within 1 business day.</p>
+          </div>
+          <button class="iconbtn" value="cancel" aria-label="Close">
+            ✕
+          </button>
+        </div>
+
+        <label class="field">
+          <span>Name</span>
+          <input required name="name" autocomplete="name" />
+        </label>
+        <label class="field">
+          <span>Work email</span>
+          <input required type="email" name="email" autocomplete="email" />
+        </label>
+        <label class="field">
+          <span>What are you building?</span>
+          <textarea name="note" rows="3" placeholder="A short note..."></textarea>
+        </label>
+
+        <div class="modal__actions">
+          <button class="btn btn--primary" value="default">Send request</button>
+          <button class="btn btn--ghost" value="cancel">Cancel</button>
+        </div>
+        <p class="tiny">
+          This is a front-end demo form (no backend wired up yet).
+        </p>
+      </form>
+    </dialog>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
